@@ -42,5 +42,73 @@
     {
         "timestamp": 63.74728,
         "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 63.74728,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 74.670849,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 77.994649,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 79.318599,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 86.226529,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 98.586286,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 107.240344,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 115.218164,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 122.720212,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 128.45205,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 140.152114,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 159.88556,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 164.468011,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 170.573738,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 178.537589,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 188.861629,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 197.97337,
+        "state": "NOT_IN_PLAY"
     }
 ]
