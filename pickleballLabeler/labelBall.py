@@ -71,7 +71,7 @@ def write_all_labels(out_path, labeled, fieldnames):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--frames-dir", required=True, help="Directory containing extracted frames (and manifest.csv)")
-    parser.add_argument("--out", default="labels.csv", help="Output CSV file for labels")
+    parser.add_argument("--out", default="labels_Sock-Hovenir.csv", help="Output CSV file for labels")
     parser.add_argument("--box-size", type=int, default=12, help="Initial box side length in pixels (original image scale)")
     parser.add_argument("--box-step", type=int, default=2, help="Pixels to grow/shrink per +/- press")
     parser.add_argument("--scale", type=float, default=2.0, help="Initial display zoom factor")
@@ -156,21 +156,28 @@ def main():
             cv2.resizeWindow(WINDOW_NAME, disp_w, disp_h)
             key = cv2.waitKey(20) & 0xFF
 
+            #make box bigger --> click '+' or '='
             if key == ord('+') or key == ord('='):
                 box_size += args.box_step
                 continue
+
+            #make box smaller --> click '-' or '_'
             elif key == ord('-') or key == ord('_'):
                 box_size = max(4, box_size - args.box_step)
                 continue
+            #zoom in/out --> click '[' or ']'
             elif key == ord(']'):
                 scale += args.scale_step
                 continue
             elif key == ord('['):
                 scale = max(0.25, scale - args.scale_step)
                 continue
+
+            # undo click --> click 'u'
             elif key == ord('u'):
-                state["click"] = None
+                state["click"] = None   # clear the click, but don't advance to next frame
                 continue
+            # save label and advance --> click ENTER or 's' 
             elif key in (13, ord('s')):  # ENTER or 's'
                 if state["click"] is None:
                     print("No click placed yet — click the ball first, or press SPACE/x to skip, "

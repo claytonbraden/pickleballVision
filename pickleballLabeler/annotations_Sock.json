@@ -1,0 +1,174 @@
+[
+    {
+        "timestamp": 2.155562,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 5.682082,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 11.109824,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 23.000052,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 30.755803,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 43.881781,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 50.971583,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 62.212243,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 64.711517,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 73.139523,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 84.965433,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 98.155399,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 130.51862,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 139.576288,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 146.474165,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 153.799941,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 161.049858,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 177.169724,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 189.41151,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 200.209504,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 206.86738,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 207.627343,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 217.149582,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 226.737427,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 236.811609,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 243.289384,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 248.679438,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 252.971387,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 261.755451,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 267.041248,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 278.6212,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 285.345575,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 293.993566,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 307.041235,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 319.65733,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 330.667063,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 344.074724,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 353.566421,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 372.126349,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 385.46002,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 403.759779,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 413.097921,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 421.095568,
+        "state": "NOT_IN_PLAY"
+    }
+]

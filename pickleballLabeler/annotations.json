@@ -1,114 +1,178 @@
 [
     {
-        "timestamp": 2.392005,
-        "state": "IN_PLAY"
-    },
-    {
-        "timestamp": 11.009607,
+        "timestamp": 0,
         "state": "NOT_IN_PLAY"
     },
     {
-        "timestamp": 19.00784,
+        "timestamp": 4.132093,
         "state": "IN_PLAY"
     },
     {
-        "timestamp": 25.075663,
+        "timestamp": 16.569472,
         "state": "NOT_IN_PLAY"
     },
     {
-        "timestamp": 34.916037,
+        "timestamp": 26.375496,
         "state": "IN_PLAY"
     },
     {
-        "timestamp": 45.875658,
-        "state": "IN_PLAY"
-    },
-    {
-        "timestamp": 47.081852,
+        "timestamp": 32.883238,
         "state": "NOT_IN_PLAY"
     },
     {
-        "timestamp": 54.521983,
+        "timestamp": 45.985051,
         "state": "IN_PLAY"
     },
     {
-        "timestamp": 59.941334,
+        "timestamp": 50.454896,
         "state": "NOT_IN_PLAY"
     },
     {
-        "timestamp": 59.941719,
+        "timestamp": 57.174927,
         "state": "IN_PLAY"
     },
     {
-        "timestamp": 63.74728,
+        "timestamp": 64.048727,
         "state": "NOT_IN_PLAY"
     },
     {
-        "timestamp": 63.74728,
-        "state": "NOT_IN_PLAY"
-    },
-    {
-        "timestamp": 74.670849,
+        "timestamp": 79.238547,
         "state": "IN_PLAY"
     },
     {
-        "timestamp": 77.994649,
-        "state": "IN_PLAY"
-    },
-    {
-        "timestamp": 79.318599,
+        "timestamp": 84.650397,
         "state": "NOT_IN_PLAY"
     },
     {
-        "timestamp": 86.226529,
+        "timestamp": 87.814588,
         "state": "IN_PLAY"
     },
     {
-        "timestamp": 98.586286,
+        "timestamp": 118.111861,
         "state": "NOT_IN_PLAY"
     },
     {
-        "timestamp": 107.240344,
+        "timestamp": 131.807762,
         "state": "IN_PLAY"
     },
     {
-        "timestamp": 115.218164,
+        "timestamp": 145.197316,
         "state": "NOT_IN_PLAY"
     },
     {
-        "timestamp": 122.720212,
+        "timestamp": 165.470995,
         "state": "IN_PLAY"
     },
     {
-        "timestamp": 128.45205,
+        "timestamp": 170.780967,
         "state": "NOT_IN_PLAY"
     },
     {
-        "timestamp": 140.152114,
+        "timestamp": 181.542859,
         "state": "IN_PLAY"
     },
     {
-        "timestamp": 159.88556,
+        "timestamp": 186.850717,
         "state": "NOT_IN_PLAY"
     },
     {
-        "timestamp": 164.468011,
-        "state": "NOT_IN_PLAY"
-    },
-    {
-        "timestamp": 170.573738,
+        "timestamp": 206.868452,
         "state": "IN_PLAY"
     },
     {
-        "timestamp": 178.537589,
+        "timestamp": 214.480193,
         "state": "NOT_IN_PLAY"
     },
     {
-        "timestamp": 188.861629,
+        "timestamp": 220.794042,
         "state": "IN_PLAY"
     },
     {
-        "timestamp": 197.97337,
+        "timestamp": 232.643813,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 243.393725,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 248.123612,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 257.991609,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 264.559516,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 278.56156,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 283.60134,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 301.001085,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 309.440911,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 318.720889,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 321.608813,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 333.078775,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 337.21075,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 344.830667,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 352.562625,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 353.294567,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 368.924345,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 378.248147,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 394.555989,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 410.79752,
+        "state": "NOT_IN_PLAY"
+    },
+    {
+        "timestamp": 426.641445,
+        "state": "IN_PLAY"
+    },
+    {
+        "timestamp": 431.759257,
         "state": "NOT_IN_PLAY"
     }
 ]

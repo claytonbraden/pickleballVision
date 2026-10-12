@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """
-Extract every Nth frame from IN_PLAY segments of a pickleball video,
-based on timestamp annotations, up to a max frame count.
+
 
 Usage:
-    python extract_inplay_frames.py --video match.mp4 --annotations annotations.json \
-        --out-dir frames_out --frame-step 5 --max-frames 500
+    python labelBall.py
+
+Serves:
+    GET  /       Renders the labeling UI, resuming from the last
+                 logged timestamp (or 0 if no annotations exist yet).
+    POST /log    Appends a single {timestamp, state} event to
+                 annotations.json.
 
 Outputs:
-    frames_out/frame_000001_t12.345.jpg, ...
-    frames_out/manifest.csv   (frame_file, timestamp_sec, frame_index, segment_id, segment_start, segment_end)
+
 """
 
 import argparse
@@ -61,9 +64,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--video", required=True, help="Path to video file")
     parser.add_argument("--annotations", required=True, help="Path to annotations JSON")
-    parser.add_argument("--out-dir", default="frames_out", help="Output directory for frames")
+    parser.add_argument("--out-dir", default="frames_out_Waters-Bright", help="Output directory for frames")
     parser.add_argument("--frame-step", type=int, default=5, help="Take every Nth frame within IN_PLAY segments")
-    parser.add_argument("--max-frames", type=int, default=500, help="Stop after extracting this many frames")
+    parser.add_argument("--max-frames", type=int, default=1000, help="Stop after extracting this many frames")
     parser.add_argument("--jpg-quality", type=int, default=95, help="JPEG quality (0-100)")
     args = parser.parse_args()
 
