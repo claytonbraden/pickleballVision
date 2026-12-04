@@ -13,6 +13,9 @@ The project also explores trajectory-based event detection to identify paddle-to
 - **Trajectory Visualization:** Map detected ball coordinates onto simulated pickleball court environments using X/Y coordinate transformations.
 - **Hit Detection:** Analyze changes in ball position, velocity, and trajectory to identify potential paddle-to-ball contact events.
 - **Model Evaluation:** Evaluate detection performance using precision, recall, mAP, and false-positive analysis, including frames where the ball is not visible.
+- **Court Mapping:** Calibrate pickleball court settings to various camera view frames, implement and calibrate to reference frames
+- **Ball Plotting:** Using X/Y pixel positions of the tracked ball from fine tuned model and court mapping reference frames, transform into a developed 2D arial view court to plot X/Y positions of the ball.
+- **Hit Counter:** Using output from ball plotting, detect patterns in X/Y position to detect a hit and number of hits within a given rally/
 
 ## Limitations
     - Due to github size limits, .pt files, video (.mp4), and frames (.png/.jpg) are not uploaded (this means some folders will be empty)
