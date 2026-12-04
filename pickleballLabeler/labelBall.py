@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """
+labelBall.py
+
 Click-to-label tool for ball bounding box annotation.
 
 Workflow per frame:
@@ -31,23 +33,13 @@ import cv2
 WINDOW_NAME = "Ball Labeler"
 
 
-def load_manifest(frames_dir):
-    manifest_path = os.path.join(frames_dir, "manifest.csv")
-    rows = []
-    if os.path.isfile(manifest_path):
-        with open(manifest_path, "r") as f:
-            reader = csv.DictReader(f)
-            for row in reader:
-                rows.append(row)
-        rows.sort(key=lambda r: int(r["frame_index"]))
-    else:
-        # fallback: just glob jpg/png files in the folder, sorted by name
-        files = sorted(
-            f for f in os.listdir(frames_dir)
-            if f.lower().endswith((".jpg", ".jpeg", ".png"))
-        )
-        rows = [{"frame_file": f, "timestamp_sec": ""} for f in files]
-    return rows
+def load_frames(frames_dir):
+    files = sorted(
+        f for f in os.listdir(frames_dir)
+        if f.lower().endswith((".jpg", ".jpeg", ".png"))
+    )
+
+    return [{"frame_file": f, "timestamp_sec": ""} for f in files]
 
 
 def load_existing_labels(out_path):
@@ -70,7 +62,7 @@ def write_all_labels(out_path, labeled, fieldnames):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--frames-dir", required=True, help="Directory containing extracted frames (and manifest.csv)")
+    parser.add_argument("--frames-dir", required=True, help="Directory containing extracted frames")
     parser.add_argument("--out", default="labels_Sock-Hovenir.csv", help="Output CSV file for labels")
     parser.add_argument("--box-size", type=int, default=12, help="Initial box side length in pixels (original image scale)")
     parser.add_argument("--box-step", type=int, default=2, help="Pixels to grow/shrink per +/- press")
@@ -83,7 +75,7 @@ def main():
 
     fieldnames = ["frame_file", "timestamp_sec", "label", "x1", "y1", "x2", "y2", "cx", "cy", "box_size"]
 
-    all_rows = load_manifest(args.frames_dir)
+    all_rows = load_frames(args.frames_dir)
     if not all_rows:
         print(f"No frames found in {args.frames_dir}", file=sys.stderr)
         sys.exit(1)
